@@ -37,3 +37,7 @@ class Solution {
         return prev;
     }
 }
+
+// Complexity	Value	Reason
+// Time	O(n)	Visit every node once
+// Space	O(1)	Only three pointer variables
